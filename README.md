@@ -193,6 +193,8 @@ B.Tech – Electronics and Communication Engineering with specialization in Data
 
 SRM Institute of Science and Technology
 
+https://github.com/Aditri-R
+
 **Priya Kumari**
 
 B.Tech – Electronics and Communication Engineering with specialization in Data Science
